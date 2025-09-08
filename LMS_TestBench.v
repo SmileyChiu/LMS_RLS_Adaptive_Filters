@@ -1,7 +1,6 @@
 module LMS_TB;
   reg Clk, Rst;
   reg signed [15:0] x_in;
-  reg signed [15:0] x_gen;
   wire signed [15:0] y_out;
   reg[15:0] input_data[0:100];
   wire signed [15:0] d, err, w0, w1, w2, w3;
